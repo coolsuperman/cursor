@@ -1,0 +1,15 @@
+{
+  "max_concurrent": 5,
+  "chunk_size": 1000,
+  "timeout": 30,
+  "use_headless": false,
+  "chrome_path": "",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+  "use_proxy": false,
+  "proxy_url": "",
+  "random_delay": true,
+  "min_delay": 1000,
+  "max_delay": 3000,
+  "max_retries": 3,
+  "retry_delay": 2
+}

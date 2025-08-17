@@ -1,0 +1,13 @@
+version: '3'
+
+services:
+  crawler:
+    build: .
+    container_name: zero-storage-crawler
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./temp:/root/temp
+    environment:
+      - DEBUG=true
+    restart: unless-stopped

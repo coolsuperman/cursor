@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  crawler:
+    build:
+      context: .
+      dockerfile: Dockerfile.headless
+    ports:
+      - "8080:8080"
+    environment:
+      - CHROME_PATH=/usr/bin/google-chrome-stable
+      - USE_HEADLESS=true
+    volumes:
+      - ./config:/app/config
+      - ./temp:/app/temp
+    cap_add:
+      - SYS_ADMIN  # 允许Chrome在容器中运行
+    security_opt:
+      - seccomp:unconfined  # 禁用seccomp以支持Chrome
+    shm_size: 2gb  # 增加共享内存大小
+    restart: unless-stopped

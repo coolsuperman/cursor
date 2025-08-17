@@ -1,0 +1,12 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+# 技术栈规范
+
+## 数据库
+## 缓存
+## 消息队列
+## 对象池
+## 内存池
